@@ -107,6 +107,8 @@ This confirmed the existence of a private post accessible via direct query.
         | 8. Extract password
         v
 [ Lab Solved ]
+
+![GraphQL Lab Screenshot](screenshots/Screenshot_2026-03-18_05-12-25.png)
 🔐 Exploited Vulnerability
 
 Broken Access Control in GraphQL
